@@ -4,7 +4,7 @@ Independent consulting case study | Fawwaz Ibrahim | December 2026
 
 **Research question:** How could AI-assisted discharge coordination reduce avoidable hospital discharge delays in Newfoundland and Labrador, and under what conditions would an intervention justify its cost?
 
-**Status:** Research, conditional scenario modeling and proposed architecture/pilot design completed; executive deck next, not a commissioned engagement. No affiliation with NL Health Services or Deloitte is implied. No patient-level data or clinical decision-making is involved.
+**Status:** Research, conditional scenario modeling, proposed architecture, pilot design and executive presentation completed. This is not a commissioned engagement. No affiliation with NL Health Services or Deloitte is implied. No patient-level data or clinical decision-making is involved.
 
 ## Start here
 
@@ -17,7 +17,7 @@ Independent consulting case study | Fawwaz Ibrahim | December 2026
 7. [Solution architecture and options](design/solution-architecture.md) — rules first, optional aggregate forecast.
 8. [Risk register](design/risk-register.md) — governance and proposed controls.
 9. [Implementation roadmap](design/implementation-roadmap.md) — stage gates and outcome evaluation.
-10. [Presentation outline](presentation/outline.md) — proposed ten-slide executive deck.
+10. [Executive presentation](https://chatgpt.com/space/page_e8e1a6b56f6c819198c0c14602900b31) — 10 executive slides and two appendices, with speaker notes and source citations (private editable deck; export to share externally). See the [presentation outline](presentation/outline.md).
 
 ## Run locally
 
@@ -40,7 +40,7 @@ Open the notebooks in numerical order. The scenario notebooks use illustrative a
 - [x] Develop illustrative incremental financial model and break-even analysis
 - [ ] Validate intervention assumptions and costs (requires real engagement data)
 - [x] Document conceptual solution architecture, pilot roadmap and risk register
-- [ ] Complete executive presentation
+- [x] Complete executive presentation
 
 ## Reproduce model and charts
 
