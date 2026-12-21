@@ -32,3 +32,11 @@ Research cutoff: 21 December 2026. Source IDs below are used throughout the diag
 ## Research method
 
 Targeted desk review, not a completed systematic review. Search subjects: local ALC burden, alternative care capacity, discharge programs, recent provincial reports, ALC prediction, discharge planning interventions, implementation barriers, and AI governance. Prioritized primary CIHI/NL sources and peer-reviewed research (reviews, trials or comparative evaluations, and directly relevant single-system prediction evidence). Included null or inconclusive results as well as promising findings. Abstracts were reviewed for several academic studies; the Nova Scotia paper was examined in full text. No primary interviews, internal EHR access, or independent audit of local intervention impact has occurred.
+
+## Additional design references
+
+| ID | Source | Use and limitations |
+|---|---|---|
+| S25 | [DischargeHUB — official service description](https://www.dischargehub.ca/) | Provider describes task automation and coordination services; not proof of specific local deployment, open interfaces or outcomes. |
+| S26 | [HL7 FHIR R4 — Task](https://hl7.org/fhir/R4/task.html) | Illustrative standard for representing task status; no assertion of local system support, version or interface availability. |
+| S27 | [Office of the Information and Privacy Commissioner NL — PHIA](https://www.oipc.nl.ca/legislation/phia/) and [Privacy Impact Assessments](https://www.oipc.nl.ca/custodians-2/privacy-impact-assessments/) | Provincial privacy context and recommended assessment practice; confirm statutory status and real pilot obligations with authorized professionals. |
