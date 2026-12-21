@@ -6,6 +6,12 @@ Independent consulting case study | Fawwaz Ibrahim | December 2026
 
 **Status:** Research, conditional scenario modeling, proposed architecture, pilot design and executive presentation completed. This is not a commissioned engagement. No affiliation with NL Health Services or Deloitte is implied. No patient-level data or clinical decision-making is involved.
 
+## Executive presentation
+
+**[View the 12-slide case study (PDF)](presentation/executive_recommendation.pdf)** · [Download the editable PowerPoint with speaker notes](presentation/executive_recommendation.pptx)
+
+The presentation summarizes the local evidence, proposed approach, illustrative operational and financial cases, risk controls and a stage-gated pilot roadmap.
+
 ## Start here
 
 1. [Project brief](research/project-brief.md) — review the scope and acceptance criteria.
@@ -17,7 +23,7 @@ Independent consulting case study | Fawwaz Ibrahim | December 2026
 7. [Solution architecture and options](design/solution-architecture.md) — rules first, optional aggregate forecast.
 8. [Risk register](design/risk-register.md) — governance and proposed controls.
 9. [Implementation roadmap](design/implementation-roadmap.md) — stage gates and outcome evaluation.
-10. [Executive presentation](https://chatgpt.com/space/page_e8e1a6b56f6c819198c0c14602900b31) — 10 executive slides and two appendices, with speaker notes and source citations (private editable deck; export to share externally). See the [presentation outline](presentation/outline.md).
+10. [Executive presentation (PDF)](presentation/executive_recommendation.pdf) — 10 executive slides and two appendices. See the [editable PowerPoint](presentation/executive_recommendation.pptx) for speaker notes and source citations.
 
 ## Run locally
 
