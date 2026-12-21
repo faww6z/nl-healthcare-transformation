@@ -1,0 +1,8 @@
+name,incremental_ai_days,annual_gross_avoidable_cash_CAD,annual_added_community_cost_CAD,annual_net_operating_cash_CAD,year_one_net_cash_CAD,npv_CAD,break_even_net_cash_per_incremental_day_CAD,break_even_gross_cash_per_released_day_CAD,break_even_avoidable_cost_per_realized_day_CAD
+Low opportunity,29.640000,1482.000000,741.000000,-49259.000000,-149259.000000,-239334.566731,2879.657096,2904.657096,11618.628385
+Reference illustration,636.480000,31824.000000,15912.000000,-34088.000000,-134088.000000,-196421.703866,134.101679,159.101679,636.406714
+"High potential, saturated capacity",0.000000,0.000000,0.000000,-50000.000000,-150000.000000,-241430.567745,,,
+"High potential, capacity headroom",2210.000000,110500.000000,55250.000000,5250.000000,-94750.000000,-85149.790387,38.621283,63.621283,254.485134
+Capacity constrained,0.000000,0.000000,0.000000,-50000.000000,-150000.000000,-241430.567745,,,
+No incremental AI effect,0.000000,0.000000,0.000000,-50000.000000,-150000.000000,-241430.567745,,,
+Implementation friction,-238.680000,0.000000,0.000000,-50000.000000,-150000.000000,-241430.567745,,,

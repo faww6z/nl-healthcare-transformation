@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "status": "Illustrative decision scenarios only; not forecasts, measured effect sizes, confidence intervals or local cost estimates.",
+    "baseline_source": "CIHI Health System Context Series, Long-Term Care — Newfoundland and Labrador, November 2025, p. 1: approximately 104,000 ALC patient-days in 2023–24.",
+    "baseline_year": "2023–24",
+    "baseline_note": "Historical scale illustration, separate from the newer CIHI indicator vintage. Current annual absolute ALC days unknown.",
+    "model_scope": "Illustrative annual province-wide scale at assumed reach; all benefits incremental to current operations. AI is compared with a new rules/workflow intervention, not just current operations.",
+    "currency": "CAD",
+    "draws": 50000,
+    "seed": 42
+  },
+  "baseline_alc_days": 104000,
+  "operational_ranges": {
+    "addressable_share": {
+      "low": 0.05,
+      "mode": 0.15,
+      "high": 0.3
+    },
+    "workflow_reach": {
+      "low": 0.3,
+      "mode": 0.6,
+      "high": 0.85
+    },
+    "rules_effect": {
+      "low": 0.05,
+      "mode": 0.15,
+      "high": 0.25
+    },
+    "incremental_ai_effect": {
+      "low": -0.03,
+      "mode": 0.06,
+      "high": 0.18
+    },
+    "capacity_ceiling_share": {
+      "low": 0.005,
+      "mode": 0.015,
+      "high": 0.04
+    }
+  },
+  "deterministic_scenarios": [
+    {
+      "name": "Low opportunity",
+      "addressable_share": 0.05,
+      "workflow_reach": 0.3,
+      "rules_effect": 0.05,
+      "incremental_ai_effect": 0.02,
+      "capacity_ceiling_share": 0.005
+    },
+    {
+      "name": "Reference illustration",
+      "addressable_share": 0.15,
+      "workflow_reach": 0.6,
+      "rules_effect": 0.15,
+      "incremental_ai_effect": 0.08,
+      "capacity_ceiling_share": 0.025
+    },
+    {
+      "name": "High potential, saturated capacity",
+      "addressable_share": 0.3,
+      "workflow_reach": 0.85,
+      "rules_effect": 0.25,
+      "incremental_ai_effect": 0.18,
+      "capacity_ceiling_share": 0.04
+    },
+    {
+      "name": "High potential, capacity headroom",
+      "addressable_share": 0.25,
+      "workflow_reach": 0.75,
+      "rules_effect": 0.1,
+      "incremental_ai_effect": 0.15,
+      "capacity_ceiling_share": 0.04
+    },
+    {
+      "name": "Capacity constrained",
+      "addressable_share": 0.15,
+      "workflow_reach": 0.6,
+      "rules_effect": 0.15,
+      "incremental_ai_effect": 0.08,
+      "capacity_ceiling_share": 0.005
+    },
+    {
+      "name": "No incremental AI effect",
+      "addressable_share": 0.15,
+      "workflow_reach": 0.6,
+      "rules_effect": 0.15,
+      "incremental_ai_effect": 0.0,
+      "capacity_ceiling_share": 0.025
+    },
+    {
+      "name": "Implementation friction",
+      "addressable_share": 0.15,
+      "workflow_reach": 0.6,
+      "rules_effect": 0.15,
+      "incremental_ai_effect": -0.03,
+      "capacity_ceiling_share": 0.025
+    }
+  ],
+  "financial_reference": {
+    "incremental_ai_setup_cost": 100000,
+    "incremental_ai_annual_cost": 50000,
+    "cash_realization_fraction": 0.25,
+    "avoidable_cash_cost_per_realized_day": 200,
+    "added_community_cost_per_incremental_day": 25,
+    "years": 3,
+    "discount_rate": 0.03
+  },
+  "financial_sensitivity": {
+    "cash_realization_fractions": [
+      0,
+      0.25,
+      0.5,
+      1
+    ],
+    "avoidable_cash_costs_per_realized_day": [
+      100,
+      200,
+      400,
+      800
+    ],
+    "added_community_cost_per_day": 25
+  }
+}

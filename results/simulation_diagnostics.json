@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "draws": 50000,
+  "share_of_assumption_draws_capacity_capped_combined": 0.49296,
+  "share_of_assumption_draws_zero_increment": 0.28784,
+  "share_of_assumption_draws_negative_increment": 0.0351,
+  "interpretation": "Fractions of arbitrary assumption-space draws, not empirical probabilities."
+}

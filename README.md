@@ -4,7 +4,7 @@ Independent consulting case study | Fawwaz Ibrahim | December 2026
 
 **Research question:** How could AI-assisted discharge coordination reduce avoidable hospital discharge delays in Newfoundland and Labrador, and under what conditions would an intervention justify its cost?
 
-**Status:** Research and problem diagnosis completed (public-source review); scenario modeling next, not a commissioned engagement. No affiliation with NL Health Services or Deloitte is implied. No patient-level data or clinical decision-making is involved.
+**Status:** Research and conditional scenario modeling completed; solution design next, not a commissioned engagement. No affiliation with NL Health Services or Deloitte is implied. No patient-level data or clinical decision-making is involved.
 
 ## Start here
 
@@ -13,7 +13,8 @@ Independent consulting case study | Fawwaz Ibrahim | December 2026
 3. [Research questions and evidence tracker](research/literature-review.md) — test the problem and competing hypotheses.
 4. [Source register](research/sources.md) — verify data definitions and retrieve the latest releases.
 5. [Analysis notebooks](notebooks/) — provincial benchmarking, exploratory scenario simulation and financial evaluation.
-6. [Presentation outline](presentation/outline.md) — proposed ten-slide executive deck.
+6. [Quantitative analysis and financial framework](research/quantitative-analysis.md) — scenario comparisons, Monte Carlo, sensitivity and incremental break-even.
+7. [Presentation outline](presentation/outline.md) — proposed ten-slide executive deck.
 
 ## Run locally
 
@@ -32,8 +33,20 @@ Open the notebooks in numerical order. The scenario notebooks use illustrative a
 - [x] Verify benchmark and collect recent public data
 - [x] Investigate public evidence on existing workflows and alternatives to AI
 - [ ] Confirm local process and integration details in a hypothetical pilot (not available in portfolio study)
-- [ ] Validate assumptions and run sensitivity analysis
-- [ ] Complete business case, risk register and executive presentation
+- [x] Develop conditional scenario model, execute 50,000 assumption draws and test sensitivity
+- [x] Develop illustrative incremental financial model and break-even analysis
+- [ ] Validate intervention assumptions and costs (requires real engagement data)
+- [ ] Complete proposed solution design, pilot, risk register and executive presentation
+
+## Reproduce model and charts
+
+```sh
+python scripts/scenario_model.py
+python scripts/generate_figures.py
+python -m unittest discover -s tests -v
+```
+
+The model compares rules-only improvements against rules plus AI. [Results](results/) and [charts](figures/) are committed; all intervention effects and cost inputs are illustrative.
 
 ## Data and ethics
 
