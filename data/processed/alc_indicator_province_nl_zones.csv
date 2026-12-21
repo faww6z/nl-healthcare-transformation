@@ -1,0 +1,86 @@
+source_row,reporting_level,jurisdiction,province_territory,trend_note,fiscal_year,alc_percent
+3,Province/territory,Newfoundland and Labrador,Newfoundland and Labrador,–,2021–2022,21.5
+4,Province/territory,Newfoundland and Labrador,Newfoundland and Labrador,–,2022–2023,23.5
+5,Province/territory,Newfoundland and Labrador,Newfoundland and Labrador,–,2023–2024,23.7
+6,Province/territory,Newfoundland and Labrador,Newfoundland and Labrador,–,2024–2025,23.2
+7,Province/territory,Newfoundland and Labrador,Newfoundland and Labrador,–,2025–2026,23.2
+8,Province/territory,Prince Edward Island,Prince Edward Island,–,2021–2022,26.7
+9,Province/territory,Prince Edward Island,Prince Edward Island,–,2022–2023,25.4
+10,Province/territory,Prince Edward Island,Prince Edward Island,–,2023–2024,23.7
+11,Province/territory,Prince Edward Island,Prince Edward Island,–,2024–2025,27.3
+12,Province/territory,Prince Edward Island,Prince Edward Island,–,2025–2026,25.2
+13,Province/territory,Nova Scotia,Nova Scotia,–,2021–2022,18.5
+14,Province/territory,Nova Scotia,Nova Scotia,–,2022–2023,20.1
+15,Province/territory,Nova Scotia,Nova Scotia,–,2023–2024,20.7
+16,Province/territory,Nova Scotia,Nova Scotia,–,2024–2025,19.8
+17,Province/territory,Nova Scotia,Nova Scotia,–,2025–2026,18.8
+18,Province/territory,New Brunswick,New Brunswick,–,2021–2022,19.1
+19,Province/territory,New Brunswick,New Brunswick,–,2022–2023,20.3
+20,Province/territory,New Brunswick,New Brunswick,–,2023–2024,21.2
+21,Province/territory,New Brunswick,New Brunswick,–,2024–2025,20.7
+22,Province/territory,New Brunswick,New Brunswick,–,2025–2026,20.8
+23,Province/territory,Ontario,Ontario,–,2021–2022,16.7
+24,Province/territory,Ontario,Ontario,–,2022–2023,18.3
+25,Province/territory,Ontario,Ontario,–,2023–2024,17.9
+26,Province/territory,Ontario,Ontario,–,2024–2025,18.3
+27,Province/territory,Ontario,Ontario,–,2025–2026,16.5
+28,Province/territory,Manitoba,Manitoba,–,2021–2022,14.7
+29,Province/territory,Manitoba,Manitoba,–,2022–2023,15.1
+30,Province/territory,Manitoba,Manitoba,–,2023–2024,15
+31,Province/territory,Manitoba,Manitoba,–,2024–2025,16.6
+32,Province/territory,Manitoba,Manitoba,–,2025–2026,17.4
+33,Province/territory,Saskatchewan,Saskatchewan,–,2021–2022,12.5
+34,Province/territory,Saskatchewan,Saskatchewan,–,2022–2023,13.2
+35,Province/territory,Saskatchewan,Saskatchewan,–,2023–2024,12.4
+36,Province/territory,Saskatchewan,Saskatchewan,–,2024–2025,11.3
+37,Province/territory,Saskatchewan,Saskatchewan,–,2025–2026,12.1
+38,Province/territory,Alberta,Alberta,–,2021–2022,13.3
+39,Province/territory,Alberta,Alberta,–,2022–2023,14.9
+40,Province/territory,Alberta,Alberta,–,2023–2024,14.6
+41,Province/territory,Alberta,Alberta,–,2024–2025,14.5
+42,Province/territory,Alberta,Alberta,–,2025–2026,14.9
+43,Province/territory,British Columbia,British Columbia,–,2021–2022,12.3
+44,Province/territory,British Columbia,British Columbia,–,2022–2023,14.1
+45,Province/territory,British Columbia,British Columbia,–,2023–2024,14.6
+46,Province/territory,British Columbia,British Columbia,–,2024–2025,15.3
+47,Province/territory,British Columbia,British Columbia,–,2025–2026,15.3
+48,Province/territory,Yukon,Yukon,–,2021–2022,6.7
+49,Province/territory,Yukon,Yukon,–,2022–2023,11.4
+50,Province/territory,Yukon,Yukon,–,2023–2024,14.7
+51,Province/territory,Yukon,Yukon,–,2024–2025,20
+52,Province/territory,Yukon,Yukon,–,2025–2026,17.4
+53,Province/territory,Northwest Territories,Northwest Territories,–,2021–2022,14.4
+54,Province/territory,Northwest Territories,Northwest Territories,–,2022–2023,10
+55,Province/territory,Northwest Territories,Northwest Territories,–,2023–2024,14.5
+56,Province/territory,Northwest Territories,Northwest Territories,–,2024–2025,17.1
+57,Province/territory,Northwest Territories,Northwest Territories,–,2025–2026,16.5
+58,Province/territory,Nunavut,Nunavut,–,2021–2022,0.3
+59,Province/territory,Nunavut,Nunavut,–,2022–2023,6.3
+60,Province/territory,Nunavut,Nunavut,–,2023–2024,4
+61,Province/territory,Nunavut,Nunavut,–,2024–2025,7.7
+62,Province/territory,Nunavut,Nunavut,–,2025–2026,6
+63,Health region,Eastern–Rural Zone (N.L.),Newfoundland and Labrador,–,2021–2022,18.3
+64,Health region,Eastern–Rural Zone (N.L.),Newfoundland and Labrador,–,2022–2023,20.9
+65,Health region,Eastern–Rural Zone (N.L.),Newfoundland and Labrador,–,2023–2024,20.3
+66,Health region,Eastern–Rural Zone (N.L.),Newfoundland and Labrador,–,2024–2025,18.8
+67,Health region,Eastern–Rural Zone (N.L.),Newfoundland and Labrador,–,2025–2026,22.5
+68,Health region,Eastern–Urban Zone (N.L.),Newfoundland and Labrador,–,2021–2022,12.6
+69,Health region,Eastern–Urban Zone (N.L.),Newfoundland and Labrador,–,2022–2023,12.4
+70,Health region,Eastern–Urban Zone (N.L.),Newfoundland and Labrador,–,2023–2024,11.2
+71,Health region,Eastern–Urban Zone (N.L.),Newfoundland and Labrador,–,2024–2025,9.4
+72,Health region,Eastern–Urban Zone (N.L.),Newfoundland and Labrador,–,2025–2026,11.2
+73,Health region,Central Zone (N.L.),Newfoundland and Labrador,–,2021–2022,33
+74,Health region,Central Zone (N.L.),Newfoundland and Labrador,–,2022–2023,37.3
+75,Health region,Central Zone (N.L.),Newfoundland and Labrador,–,2023–2024,37.5
+76,Health region,Central Zone (N.L.),Newfoundland and Labrador,–,2024–2025,39.2
+77,Health region,Central Zone (N.L.),Newfoundland and Labrador,–,2025–2026,38.6
+78,Health region,Labrador–Grenfell Zone (N.L.),Newfoundland and Labrador,–,2021–2022,30.2
+79,Health region,Labrador–Grenfell Zone (N.L.),Newfoundland and Labrador,–,2022–2023,25.5
+80,Health region,Labrador–Grenfell Zone (N.L.),Newfoundland and Labrador,–,2023–2024,20.4
+81,Health region,Labrador–Grenfell Zone (N.L.),Newfoundland and Labrador,–,2024–2025,27.8
+82,Health region,Labrador–Grenfell Zone (N.L.),Newfoundland and Labrador,–,2025–2026,26
+83,Health region,Western Zone (N.L.),Newfoundland and Labrador,–,2021–2022,29.9
+84,Health region,Western Zone (N.L.),Newfoundland and Labrador,–,2022–2023,34.9
+85,Health region,Western Zone (N.L.),Newfoundland and Labrador,–,2023–2024,40.3
+86,Health region,Western Zone (N.L.),Newfoundland and Labrador,–,2024–2025,38.4
+87,Health region,Western Zone (N.L.),Newfoundland and Labrador,–,2025–2026,34.6

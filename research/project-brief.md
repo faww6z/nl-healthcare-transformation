@@ -1,4 +1,4 @@
-# Project brief — draft for review
+# Project brief — scope approved
 
 ## Decision to support
 
@@ -6,7 +6,7 @@ Should NL Health Services pilot AI-assisted administrative discharge coordinatio
 
 ## Context
 
-Alternate level of care (ALC) describes hospital stays where a patient no longer requires acute care but is awaiting an appropriate next care setting. Historical CIHI benchmarking reported 24.3% of hospital days designated ALC in NL in 2023–24 versus 16.9% for the reported Canadian aggregate. These figures establish context, not the portion of delays a technology intervention can prevent.
+Alternate level of care (ALC) describes hospital stays where a patient no longer requires acute care but is awaiting an appropriate next care setting. The September 2026 CIHI indicator workbook reports 23.2% of eligible hospital days designated ALC in NL in 2025–26; the earlier context report separately documented about 104,000 ALC days in 2023–24. CIHI cautions against treating differences in service profiles as comparative performance. These figures establish context, not the portion of delays a technology intervention can prevent.
 
 NL Health Services has introduced DischargeHUB and CorCare. Investigate the capabilities, adoption and remaining gaps before proposing integration or new technology. Do not assume their internal workflows, interfaces, APIs or shortcomings are known.
 
@@ -37,4 +37,4 @@ NL Health Services has introduced DischargeHUB and CorCare. Investigate the capa
 
 ## Acceptance checkpoint
 
-Confirm the research question, administrative scope, proposed regional comparison and pilot focus before the detailed analysis begins.
+Scope approved before research. Review findings and confirm any change to the proposed pilot scope before model development.
